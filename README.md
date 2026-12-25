@@ -11,6 +11,11 @@ after the reset or after signing in with another account yourself.
 | Keep the steps the skill had already saved | Reopen with `claude --resume` |
 | | Confirm before work continues |
 
+## Two accounts
+Install the skill on both. Claude Code on one computer shares the checkpoint
+automatically. In the Claude app, connect the same Google Drive to both, or
+copy the checkpoint text across.
+
 ## Limitations
 - The hook is Claude Code only. Elsewhere, ask the skill to save as you go.
 - Step-by-step progress exists only if Claude saved it during the task.
