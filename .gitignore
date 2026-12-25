@@ -1,0 +1,12 @@
+# local configuration and state
+config/accounts.json
+checkpoints/
+.switch-skill/
+.env
+*.key
+*.pem
+credentials*
+# python
+__pycache__/
+*.pyc
+.venv/

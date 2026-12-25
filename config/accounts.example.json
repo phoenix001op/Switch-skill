@@ -1,0 +1,6 @@
+{
+  "accounts": [
+    { "label": "Primary", "email": "first@example.com", "priority": 1, "authorized": true },
+    { "label": "Backup", "email": "second@example.com", "priority": 2, "authorized": true }
+  ]
+}
